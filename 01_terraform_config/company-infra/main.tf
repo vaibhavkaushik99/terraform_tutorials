@@ -11,7 +11,7 @@ provider "google" {
   credentials = file("~/Downloads/winter-alliance-426614-v2-38d5df11c0fb.json")
   project     = "winter-alliance-426614-v2"
   region      = "us-east1"
-  zone        = "asia-east1-a"
+  zone        = "us-east1-a"
 }
 
 # GKE Cluster - Zonal cluster
