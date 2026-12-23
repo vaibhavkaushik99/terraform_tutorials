@@ -1,0 +1,6 @@
+credential_file    = "~/Downloads/winter-alliance-426614-v2-38d5df11c0fb.json"
+project            = "winter-alliance-426614-v2"
+region             = "us-east1"
+zone               = "us-east1-a"
+cloud_router_name  = "my-cloud-router"
+cloud_nat_name     = "my-cloud-nat"

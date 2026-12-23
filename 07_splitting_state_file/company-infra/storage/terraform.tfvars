@@ -1,0 +1,5 @@
+credential_file    = "~/Downloads/winter-alliance-426614-v2-38d5df11c0fb.json"
+project            = "winter-alliance-426614-v2"
+region             = "us-east1"
+zone               = "us-east1-a"
+gcs_bucket_name    = "dummy-bucket"
