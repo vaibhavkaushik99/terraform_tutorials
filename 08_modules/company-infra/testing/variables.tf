@@ -7,7 +7,7 @@ variable "project" {
   type        = string
 
   validation {
-    condition     = contains(["winter-alliance-426614-v2"], var.project)
+    condition     = contains(["winter-alliance-426614-v2", "sturdy-comfort-426417-n6"], var.project)
     error_message = "Incorrect project name"
   }
 }
