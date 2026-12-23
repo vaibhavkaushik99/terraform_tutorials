@@ -17,10 +17,11 @@ The Values will be shown in the end after a successful Terraform Apply
 The output will look like something this:
 
 "Apply complete! Resources: 1 added, 0 changed, 0 destroyed."
+
 Outputs:
 gke_num_nodes = 1
 cloud_nat_log_check = true
-compute_vm_ip = "<Some-IP>"
+compute_vm_ip = "Some-IP"
 
 We can also retrieve the output later with: `terraform output`
 
